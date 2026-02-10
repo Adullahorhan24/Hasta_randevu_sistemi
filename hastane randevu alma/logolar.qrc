@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="logolar">
+    <file>logo1.jpg</file>
+    <file>logo2.png</file>
+    <file>logo3.png</file>
+    <file>logo4.webp</file>
+  </qresource>
+</RCC>
